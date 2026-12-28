@@ -1,0 +1,14 @@
+pdfplumber
+pandas
+pymysql
+python-dotenv
+boto3
+langchain
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+chromadb
+langchain-chroma
+langchain-groq
+plotly
+streamlit
